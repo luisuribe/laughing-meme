@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/hoyesfestivo.co.ico",
     "slug": "hoyesfestivo",
     "status": "up",
-    "uptime": "74.73%",
+    "uptime": "74.74%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "53.84%",
-    "time": 323,
-    "timeDay": 521,
-    "timeWeek": 354,
-    "timeMonth": 352,
-    "timeYear": 323,
+    "uptimeYear": "54.12%",
+    "time": 322,
+    "timeDay": 165,
+    "timeWeek": 338,
+    "timeMonth": 349,
+    "timeYear": 322,
     "dailyMinutesDown": {
       "2026-05-27": 1428,
       "2026-05-26": 1440,
@@ -182,8 +182,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   }
 ]
